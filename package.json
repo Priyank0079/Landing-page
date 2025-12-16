@@ -4,9 +4,9 @@
   "description": "Modern tech product landing page built with Next.js and Tailwind CSS",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node init && next dev",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "lint": "next lint"
   },
   "dependencies": {
@@ -23,4 +23,3 @@
     "eslint-config-next": "^14.0.4"
   }
 }
-
